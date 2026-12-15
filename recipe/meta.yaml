@@ -1,5 +1,5 @@
 {% set name = "neuralforecast" %}
-{% set version = "3.4.0" %}
+{% set version = "3.4.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/neuralforecast-{{ version }}.tar.gz
-  sha256: f8258b44c003f43f06de6a5672680d79961f4361282ebd70d53434a51a3ca28d
+  sha256: 47cb7367dfec17524342563694568cf3ba34035e2caabc004318ad8b5972369f
 
 build:
   number: 0
